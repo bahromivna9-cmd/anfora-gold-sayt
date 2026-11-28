@@ -1,12 +1,12 @@
 /* =========================================================
-   ANFORA GOLD — MA'LUMOTLAR FAYLI (admin.html orqali yaratilgan: 28.11.2026, 23:29:17)
+   ANFORA GOLD — MA'LUMOTLAR FAYLI (admin.html orqali yaratilgan: 29.11.2026, 00:11:20)
    Telegram'dan avtomatik kelgan mahsulotlar products.js da.
    ========================================================= */
 
-const DATA_STAMP = "2026-11-28T18:29:17.050Z";
+const DATA_STAMP = "2026-11-28T19:11:20.434Z";
 
 const SETTINGS = {
-  pricePerGram: 1060000,
+  pricePerGram: null,
   priceDate: "2026-11-28",
 };
 
