@@ -3,7 +3,7 @@
    Telegram'dan avtomatik kelgan mahsulotlar products.js da.
    ========================================================= */
 
-const DATA_STAMP = "2026-11-28T18:20:30.941Z";
+const DATA_STAMP = "2026-11-28T18:23:43.096Z";
 
 const SETTINGS = {
   pricePerGram: 1200000,
@@ -29,6 +29,11 @@ const CATEGORIES = [
   {
     "id": "zirak",
     "name": "Zirak to'plamlari",
+    "icon": "i-ring"
+  },
+  {
+    "id": "sirga",
+    "name": "Sirg'alar",
     "icon": "i-ring"
   },
   {
@@ -69,8 +74,8 @@ const OVERRIDES = {
   "name": "Oltin bilaguzuk"
  },
  "2887": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "2965": {
   "cat": "zanjir",
@@ -81,64 +86,64 @@ const OVERRIDES = {
   "name": "Oltin zanjir"
  },
  "3439": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3442": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3445": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3448": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "3451": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "3454": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "3457": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3460": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3463": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3466": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3469": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3472": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3475": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3478": {
   "cat": "uzuk",
   "name": "Tilla uzuk"
  },
  "3480": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3483": {
   "cat": "uzuk",
@@ -153,20 +158,20 @@ const OVERRIDES = {
   "name": "Tilla uzuk"
  },
  "3490": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "3492": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3498": {
   "cat": "bilaguzuk",
   "name": "Oltin bilaguzuk"
  },
  "3503": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3545": {
   "cat": "uzuk",
@@ -187,6 +192,14 @@ const OVERRIDES = {
  "3553": {
   "cat": "uzuk",
   "name": "Tilla uzuk"
+ },
+ "3555": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "3557": {
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3561": {
   "cat": "uzuk",
@@ -293,40 +306,40 @@ const OVERRIDES = {
   "name": "Tilla uzuk"
  },
  "3715": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3717": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3743": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3745": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3747": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3749": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3751": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3753": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3755": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3757": {
   "cat": "bilaguzuk",
@@ -376,6 +389,14 @@ const OVERRIDES = {
   "cat": "uzuk",
   "name": "Tilla uzuk"
  },
+ "3792": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "3794": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "3798": {
   "cat": "uzuk",
   "name": "Tilla uzuk"
@@ -399,6 +420,10 @@ const OVERRIDES = {
  "3829": {
   "cat": "bilaguzuk",
   "name": "Oltin bilaguzuk"
+ },
+ "3833": {
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "3849": {
   "cat": "bilaguzuk",
@@ -452,6 +477,10 @@ const OVERRIDES = {
   "cat": "zanjir",
   "name": "Oltin zanjir"
  },
+ "3960": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "3964": {
   "cat": "bilaguzuk",
   "name": "Oltin bilaguzuk"
@@ -484,13 +513,61 @@ const OVERRIDES = {
   "cat": "zanjir",
   "name": "Oltin zanjir"
  },
+ "4049": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4051": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4053": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4055": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "4057": {
   "cat": "toplam",
   "name": "Oltin to'plam"
  },
+ "4059": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4061": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4063": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4065": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4067": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "4069": {
   "cat": "toplam",
   "name": "Oltin to'plam"
+ },
+ "4071": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4075": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
+ "4105": {
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4109": {
   "cat": "bilaguzuk",
@@ -512,29 +589,33 @@ const OVERRIDES = {
   "cat": "boshqa",
   "name": "Oltin kulon"
  },
+ "4181": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "4185": {
   "cat": "bilaguzuk",
   "name": "Oltin bilaguzuk"
  },
  "4193": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4258": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4260": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4262": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4264": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4270": {
   "cat": "uzuk",
@@ -600,6 +681,10 @@ const OVERRIDES = {
   "cat": "zanjir",
   "name": "Oltin zanjir"
  },
+ "4692": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "4817": {
   "cat": "zanjir",
   "name": "Oltin zanjir"
@@ -617,8 +702,8 @@ const OVERRIDES = {
   "name": "Oltin bilaguzuk"
  },
  "4843": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4862": {
   "cat": "zanjir",
@@ -641,28 +726,28 @@ const OVERRIDES = {
   "name": "Oltin zanjir"
  },
  "4960": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "4962": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "4964": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4966": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4968": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4970": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "4973": {
   "cat": "zanjir",
@@ -686,7 +771,7 @@ const OVERRIDES = {
   "note": "Oq oltin"
  },
  "5128": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "5149": {
@@ -748,6 +833,10 @@ const OVERRIDES = {
  "5429": {
   "cat": "zanjir",
   "name": "Kulonli marjon"
+ },
+ "5444": {
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "5509": {
   "cat": "zanjir",
@@ -832,6 +921,10 @@ const OVERRIDES = {
  "5655": {
   "name": "Yengil gulli to'plam"
  },
+ "5726": {
+  "cat": "sirga",
+  "name": "Sirg'a"
+ },
  "5734": {
   "cat": "toplam",
   "name": "Oltin to'plam"
@@ -841,8 +934,8 @@ const OVERRIDES = {
   "name": "Tilla uzuk"
  },
  "5750": {
-  "cat": "zirak",
-  "name": "Zirak to'plami"
+  "cat": "sirga",
+  "name": "Sirg'a"
  },
  "5789": {
   "cat": "zanjir",
@@ -857,7 +950,7 @@ const OVERRIDES = {
   "name": "Kulonli marjon"
  },
  "5819": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "5823": {
@@ -1029,7 +1122,7 @@ const OVERRIDES = {
   "name": "Kulonli marjon"
  },
  "6248": {
-  "cat": "zirak",
+  "cat": "sirga",
   "name": "Sirg'a"
  },
  "6250": {
