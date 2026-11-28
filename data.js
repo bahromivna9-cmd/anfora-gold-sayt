@@ -3,7 +3,7 @@
    Telegram'dan avtomatik kelgan mahsulotlar products.js da.
    ========================================================= */
 
-const DATA_STAMP = "2026-11-28T18:23:43.096Z";
+const DATA_STAMP = "2026-11-28T18:27:09.325Z";
 
 const SETTINGS = {
   pricePerGram: 1200000,
@@ -28,7 +28,7 @@ const CATEGORIES = [
   },
   {
     "id": "zirak",
-    "name": "Zirak to'plamlari",
+    "name": "Komplektlar",
     "icon": "i-ring"
   },
   {
