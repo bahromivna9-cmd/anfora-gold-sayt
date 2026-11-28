@@ -185,7 +185,7 @@ function parseCaption(raw) {
     return { cat: "zirak", name: "Zirak to'plami", vlabel: "Tarkibi", variants: [["Zirak", fmtW(weights[0].v)], ["Uzuk", fmtW(weights[1].v)]], note };
   }
   if (has("Zirak") && !sizes.length) {
-    return { cat: "zirak", name: "Sirg'a", vlabel: "Og'irligi", variants: weights.map((w, i) => [weights.length > 1 ? `${i + 1}-variant` : "Sirg'a", fmtW(w.v)]), note };
+    return { cat: "sirga", name: "Sirg'a", vlabel: "Og'irligi", variants: weights.map((w, i) => [weights.length > 1 ? `${i + 1}-variant` : "Sirg'a", fmtW(w.v)]), note };
   }
 
   // 5) Uzuk: o'lcham + og'irlik(lar)
