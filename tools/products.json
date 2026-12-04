@@ -1,6 +1,428 @@
 {
- "updated": "2026-12-04T17:08:51.148Z",
+ "updated": "2026-12-04T23:57:52.801Z",
  "products": [
+  {
+   "id": 6610,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16.5",
+     "2,18 g"
+    ],
+    [
+     "17",
+     "2,01 g"
+    ],
+    [
+     "17.5",
+     "2,19 g"
+    ],
+    [
+     "18",
+     "2,17 / 2,16 g"
+    ],
+    [
+     "18.5",
+     "2,1 / 2,31 g"
+    ],
+    [
+     "19",
+     "2,39 g"
+    ],
+    [
+     "19.5",
+     "2,45 g"
+    ],
+    [
+     "20",
+     "3,25 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6610-6611.jpg",
+   "imgs": [
+    "images/tg/6610-6611.jpg",
+    "images/tg/6610-6610.jpg"
+   ],
+   "caption": "3.43гр\n\n\n20 razmer 3.25gr\n19.5 razmer 2.45gr\n19 razmer 2.39gr\n18.5 razmer 2.10gr , 2.31gr\n18 razmer 2.17gr , 2.16gr\n17.5 razmer 2.19gr\n17 razmer 2.01gr\n16.5 razmer 2.18gr",
+   "msgs": [
+    6610,
+    6611
+   ]
+  },
+  {
+   "id": 6608,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Zirak",
+     "4,63 g"
+    ],
+    [
+     "Uzuk, 20 o'lcham",
+     "3,25 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6608-6609.jpg",
+   "imgs": [
+    "images/tg/6608-6609.jpg",
+    "images/tg/6608-6608.jpg"
+   ],
+   "caption": "4.63гр\n\n20 размер 3.25гр",
+   "msgs": [
+    6608,
+    6609
+   ]
+  },
+  {
+   "id": 6606,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16.5",
+     "2,18 g"
+    ],
+    [
+     "17",
+     "2,01 g"
+    ],
+    [
+     "17.5",
+     "2,19 g"
+    ],
+    [
+     "18",
+     "2,17 / 2,16 g"
+    ],
+    [
+     "18.5",
+     "2,1 / 2,31 g"
+    ],
+    [
+     "19",
+     "2,39 g"
+    ],
+    [
+     "19.5",
+     "2,45 g"
+    ],
+    [
+     "20",
+     "3,25 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6606-6607.jpg",
+   "imgs": [
+    "images/tg/6606-6607.jpg",
+    "images/tg/6606-6606.jpg"
+   ],
+   "caption": "Hamma razmerlaridan keldi \n\n\n20 razmer 3.25gr\n19.5 razmer 2.45gr\n19 razmer 2.39gr\n18.5 razmer 2.10gr , 2.31gr\n18 razmer 2.17gr , 2.16gr\n17.5 razmer 2.19gr\n17 razmer 2.01gr\n16.5 razmer 2.18gr",
+   "msgs": [
+    6606,
+    6607
+   ]
+  },
+  {
+   "id": 6604,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16",
+     "1,01 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6604-6605.jpg",
+   "imgs": [
+    "images/tg/6604-6605.jpg",
+    "images/tg/6604-6604.jpg"
+   ],
+   "caption": "16 razmer 1.01gr",
+   "msgs": [
+    6604,
+    6605
+   ]
+  },
+  {
+   "id": 6602,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "18.5",
+     "1,14 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6602-6603.jpg",
+   "imgs": [
+    "images/tg/6602-6603.jpg",
+    "images/tg/6602-6602.jpg"
+   ],
+   "caption": "18.5 razmer 1.14gr",
+   "msgs": [
+    6602,
+    6603
+   ]
+  },
+  {
+   "id": 6600,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "18.5",
+     "1,35 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6600-6601.jpg",
+   "imgs": [
+    "images/tg/6600-6601.jpg",
+    "images/tg/6600-6600.jpg"
+   ],
+   "caption": "18.5 razmer 1.35gr",
+   "msgs": [
+    6600,
+    6601
+   ]
+  },
+  {
+   "id": 6598,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "17",
+     "1,52 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6598-6599.jpg",
+   "imgs": [
+    "images/tg/6598-6599.jpg",
+    "images/tg/6598-6598.jpg"
+   ],
+   "caption": "17 razmer 1.52gr",
+   "msgs": [
+    6598,
+    6599
+   ]
+  },
+  {
+   "id": 6596,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 17 o'lcham",
+     "1,01 g"
+    ],
+    [
+     "Zirak",
+     "1,03 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6596-6597.jpg",
+   "imgs": [
+    "images/tg/6596-6597.jpg",
+    "images/tg/6596-6596.jpg"
+   ],
+   "caption": "Qizla 2 dona keldi \n\n\n17 razmer 1.01gr, 1.03gr",
+   "msgs": [
+    6596,
+    6597
+   ]
+  },
+  {
+   "id": 6594,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "17",
+     "2,35 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6594-6595.jpg",
+   "imgs": [
+    "images/tg/6594-6595.jpg",
+    "images/tg/6594-6594.jpg"
+   ],
+   "caption": "17 razmer 2.35gr",
+   "msgs": [
+    6594,
+    6595
+   ]
+  },
+  {
+   "id": 6592,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "17.5",
+     "2,04 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6592-6593.jpg",
+   "imgs": [
+    "images/tg/6592-6593.jpg",
+    "images/tg/6592-6592.jpg"
+   ],
+   "caption": "17.5 razmer 2.04gr",
+   "msgs": [
+    6592,
+    6593
+   ]
+  },
+  {
+   "id": 6590,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "18",
+     "1,92 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6590-6591.jpg",
+   "imgs": [
+    "images/tg/6590-6591.jpg",
+    "images/tg/6590-6590.jpg"
+   ],
+   "caption": "18 razmer 1.92gr",
+   "msgs": [
+    6590,
+    6591
+   ]
+  },
+  {
+   "id": 6588,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "17",
+     "2,25 g"
+    ],
+    [
+     "18",
+     "2,45 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6588-6589.jpg",
+   "imgs": [
+    "images/tg/6588-6589.jpg",
+    "images/tg/6588-6588.jpg"
+   ],
+   "caption": "17 razmer 2.25gr\n\n18 razmer 2.45gr",
+   "msgs": [
+    6588,
+    6589
+   ]
+  },
+  {
+   "id": 6586,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "2,88 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6586-6587.jpg",
+   "imgs": [
+    "images/tg/6586-6587.jpg",
+    "images/tg/6586-6586.jpg"
+   ],
+   "caption": "19.5 2.88gr",
+   "msgs": [
+    6586,
+    6587
+   ]
+  },
+  {
+   "id": 6584,
+   "date": "2026-12-04",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 19 o'lcham",
+     "1,88 g"
+    ],
+    [
+     "Zirak",
+     "3,81 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6584-6585.jpg",
+   "imgs": [
+    "images/tg/6584-6585.jpg",
+    "images/tg/6584-6584.jpg"
+   ],
+   "caption": "19 razmer 1.88gr\n\n3.81gr",
+   "msgs": [
+    6584,
+    6585
+   ]
+  },
   {
    "id": 6580,
    "date": "2026-12-04",
@@ -528,6 +950,7 @@
    "img": "images/tg/6520-6521.jpg",
    "imgs": [
     "images/tg/6520-6521.jpg",
+    "images/tg/6520-6520.jpg",
     "images/tg/6520-6520.jpg"
    ],
    "caption": "16.5 razmer 1.62gram \n17 razmer 1.67gram \n18 razmer 1.96gram \n\n2.85gram, 2.77gram",
