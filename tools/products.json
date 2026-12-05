@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-04T23:57:52.801Z",
+ "updated": "2026-12-05T07:28:16.556Z",
  "products": [
+  {
+   "id": 6619,
+   "date": "2026-12-05",
+   "status": "aniqlanmoqda",
+   "cat": "bilaguzuk",
+   "name": "Oltin bilaguzuk",
+   "vlabel": "Uzunlik",
+   "variants": [
+    [
+     "19.5 sm",
+     "8,63 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6619-6619.jpg",
+   "imgs": [
+    "images/tg/6619-6619.jpg",
+    "images/tg/6619-6620.jpg"
+   ],
+   "caption": "8.63gr\n\n19.5 cm",
+   "msgs": [
+    6619,
+    6620
+   ]
+  },
+  {
+   "id": 6617,
+   "date": "2026-12-05",
+   "status": "aniqlanmoqda",
+   "cat": "bilaguzuk",
+   "name": "Oltin bilaguzuk",
+   "vlabel": "Uzunlik",
+   "variants": [
+    [
+     "20 sm",
+     "6,76 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6617-6618.jpg",
+   "imgs": [
+    "images/tg/6617-6618.jpg",
+    "images/tg/6617-6617.jpg"
+   ],
+   "caption": "6.76gr \n20cm",
+   "msgs": [
+    6617,
+    6618
+   ]
+  },
+  {
+   "id": 6615,
+   "date": "2026-12-05",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "24,52 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6615-6616.jpg",
+   "imgs": [
+    "images/tg/6615-6616.jpg",
+    "images/tg/6615-6615.jpg"
+   ],
+   "caption": "24.52gr",
+   "msgs": [
+    6615,
+    6616
+   ]
+  },
   {
    "id": 6610,
    "date": "2026-12-04",
