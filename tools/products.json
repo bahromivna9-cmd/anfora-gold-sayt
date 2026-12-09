@@ -1,6 +1,338 @@
 {
- "updated": "2026-12-05T16:32:05.774Z",
+ "updated": "2026-12-09T23:21:49.483Z",
  "products": [
+  {
+   "id": 6654,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16.5",
+     "2,29 g"
+    ],
+    [
+     "17",
+     "2,2 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6654-6655.jpg",
+   "imgs": [
+    "images/tg/6654-6655.jpg",
+    "images/tg/6654-6654.jpg"
+   ],
+   "caption": "16.5 razmer 2.29gr\n\n17 razmer 2.20gr",
+   "msgs": [
+    6654,
+    6655
+   ]
+  },
+  {
+   "id": 6652,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16.5",
+     "1,23 g"
+    ],
+    [
+     "17",
+     "1,48 g"
+    ],
+    [
+     "17.5",
+     "1,44 g"
+    ],
+    [
+     "18",
+     "1,47 / 1,35 g"
+    ],
+    [
+     "18.5",
+     "1,44 / 1,42 g"
+    ],
+    [
+     "19",
+     "1,52 / 1,69 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6652-6652.jpg",
+   "imgs": [
+    "images/tg/6652-6652.jpg",
+    "images/tg/6652-6653.jpg"
+   ],
+   "caption": "2.75gr, 2.92gr\n\n16.5 razmer 1.23gr\n17 razmer 1.48gr\n17.5 razmer 1.44gr\n18 razmer 1.47gr, 1.35gr\n18.5 razmer 1.44gr , 1.42gr\n19 razmer 1.52gr, 1.69gr",
+   "msgs": [
+    6652,
+    6653
+   ]
+  },
+  {
+   "id": 6648,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16.5",
+     "1,23 g"
+    ],
+    [
+     "17",
+     "1,48 g"
+    ],
+    [
+     "17.5",
+     "1,44 g"
+    ],
+    [
+     "18",
+     "1,47 / 1,35 g"
+    ],
+    [
+     "18.5",
+     "1,44 / 1,42 g"
+    ],
+    [
+     "19",
+     "1,52 / 1,69 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6648-6649.jpg",
+   "imgs": [
+    "images/tg/6648-6649.jpg",
+    "images/tg/6648-6650.jpg",
+    "images/tg/6648-6648.jpg",
+    "images/tg/6648-6651.jpg"
+   ],
+   "caption": "16.5 razmer 1.23gr\n17 razmer 1.48gr\n17.5 razmer 1.44gr\n18 razmer 1.47gr, 1.35gr\n18.5 razmer 1.44gr , 1.42gr\n19 razmer 1.52gr, 1.69gr",
+   "msgs": [
+    6648,
+    6649,
+    6650,
+    6651
+   ]
+  },
+  {
+   "id": 6646,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16",
+     "2,07 g"
+    ],
+    [
+     "18",
+     "2,26 g"
+    ],
+    [
+     "18.5",
+     "2,26 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6646-6647.jpg",
+   "imgs": [
+    "images/tg/6646-6647.jpg",
+    "images/tg/6646-6646.jpg"
+   ],
+   "caption": "16 razmer 2.07gr\n18 razmer 2.26gr\n18.5 razmer 2.26gr",
+   "msgs": [
+    6646,
+    6647
+   ]
+  },
+  {
+   "id": 6642,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16.5",
+     "1,51 g"
+    ],
+    [
+     "17.5",
+     "1,56 g"
+    ],
+    [
+     "18",
+     "1,48 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6642-6643.jpg",
+   "imgs": [
+    "images/tg/6642-6643.jpg",
+    "images/tg/6642-6644.jpg",
+    "images/tg/6642-6642.jpg",
+    "images/tg/6642-6645.jpg"
+   ],
+   "caption": "2.44gr \n\n16.5 razmer 1.51gr\n17.5 razmer 1.56gr\n18 razmer 1.48gr",
+   "msgs": [
+    6642,
+    6643,
+    6644,
+    6645
+   ]
+  },
+  {
+   "id": 6638,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "17.5",
+     "1,68 g"
+    ],
+    [
+     "18",
+     "1,68 g"
+    ],
+    [
+     "18.5",
+     "1,7 g"
+    ],
+    [
+     "19",
+     "1,71 g"
+    ],
+    [
+     "19.5",
+     "1,77 / 1,74 / 1,85 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6638-6639.jpg",
+   "imgs": [
+    "images/tg/6638-6639.jpg",
+    "images/tg/6638-6641.jpg",
+    "images/tg/6638-6638.jpg",
+    "images/tg/6638-6640.jpg"
+   ],
+   "caption": "17.5 razmer 1.68gr\n18 razmer 1.68gr \n18.5 razmer 1.70gr\n19 razmer 1.71gr\n19.5 razmer 1.77gr, 1.74gr , 1.85gr",
+   "msgs": [
+    6638,
+    6639,
+    6640,
+    6641
+   ]
+  },
+  {
+   "id": 6634,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "16",
+     "2,14 g"
+    ],
+    [
+     "16.5",
+     "2,18 g"
+    ],
+    [
+     "17.5",
+     "2,33 / 2,27 g"
+    ],
+    [
+     "18.5",
+     "2,43 / 2,38 g"
+    ],
+    [
+     "20",
+     "2,67 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6634-6635.jpg",
+   "imgs": [
+    "images/tg/6634-6635.jpg",
+    "images/tg/6634-6636.jpg",
+    "images/tg/6634-6634.jpg",
+    "images/tg/6634-6637.jpg"
+   ],
+   "caption": "3.08gr , 3.08gr\n\n16 razmer 2.14gr\n16.5 razmer 2.18gr\n17.5 razmer 2.33gr , 2.27gr\n18.5 razmer 2.43gr, 2.38gr \n20 razmer 2.67gr",
+   "msgs": [
+    6634,
+    6635,
+    6636,
+    6637
+   ]
+  },
+  {
+   "id": 6630,
+   "date": "2026-12-09",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "15.5",
+     "3,4 g"
+    ],
+    [
+     "17",
+     "2,69 g"
+    ],
+    [
+     "17.5",
+     "2,38 / 2,47 / 2,73 / 2,55 g"
+    ],
+    [
+     "18",
+     "2,69 g"
+    ],
+    [
+     "18.5",
+     "2,68 / 2,6 g"
+    ],
+    [
+     "20",
+     "2,88 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6630-6630.jpg",
+   "imgs": [
+    "images/tg/6630-6630.jpg",
+    "images/tg/6630-6633.jpg",
+    "images/tg/6630-6631.jpg",
+    "images/tg/6630-6632.jpg"
+   ],
+   "caption": "4.12gr\n\n15.5 razmer 3.40gr\n17 razmer 2.69gr\n17.5 razmer 2.38gr, 2.47gr , 2.73gr, 2.55gr , \n18 razmer 2.69gr\n18.5 razmer 2.68gr, 2.60gr\n20 razmer 2.88gr",
+   "msgs": [
+    6630,
+    6631,
+    6632,
+    6633
+   ]
+  },
   {
    "id": 6627,
    "date": "2026-12-05",
