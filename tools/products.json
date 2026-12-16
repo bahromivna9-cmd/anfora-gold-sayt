@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-12T11:26:58.902Z",
+ "updated": "2026-12-16T00:14:42.999Z",
  "products": [
+  {
+   "id": 6658,
+   "date": "2026-12-15",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "17",
+     "2,57 g"
+    ],
+    [
+     "17.5",
+     "2,74 g"
+    ],
+    [
+     "18",
+     "2,85 g"
+    ],
+    [
+     "18.5",
+     "3,15 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6658-6658.jpg",
+   "imgs": [
+    "images/tg/6658-6658.jpg",
+    "images/tg/6658-6659.jpg"
+   ],
+   "caption": "Yana keldi ❤️‍🔥\n\n17 razmer 2.57gr\n17.5 razmer 2.74gr\n18 razmer 2.85gr\n18.5 razmer 3.15gr",
+   "msgs": [
+    6658,
+    6659
+   ]
+  },
+  {
+   "id": 6656,
+   "date": "2026-12-15",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "12,42 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6656-6656.jpg",
+   "imgs": [
+    "images/tg/6656-6656.jpg",
+    "images/tg/6656-6657.jpg"
+   ],
+   "caption": "12.42gr",
+   "msgs": [
+    6656,
+    6657
+   ]
+  },
   {
    "id": 6654,
    "date": "2026-12-09",
