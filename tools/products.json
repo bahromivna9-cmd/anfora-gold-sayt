@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-16T00:14:42.999Z",
+ "updated": "2026-12-16T20:26:40.023Z",
  "products": [
+  {
+   "id": 6680,
+   "date": "2026-12-16",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18 o'lcham",
+     "2,05 g"
+    ],
+    [
+     "Zirak",
+     "3,64 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6680-6681.jpg",
+   "imgs": [
+    "images/tg/6680-6681.jpg",
+    "images/tg/6680-6683.jpg",
+    "images/tg/6680-6680.jpg",
+    "images/tg/6680-6682.jpg"
+   ],
+   "caption": "18 razmer 2.05gr\n\n\n3.64gr",
+   "msgs": [
+    6680,
+    6681,
+    6682,
+    6683
+   ]
+  },
+  {
+   "id": 6676,
+   "date": "2026-12-16",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 19 o'lcham",
+     "3,18 g"
+    ],
+    [
+     "Zirak",
+     "5,4 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6676-6676.jpg",
+   "imgs": [
+    "images/tg/6676-6676.jpg",
+    "images/tg/6676-6679.jpg",
+    "images/tg/6676-6677.jpg",
+    "images/tg/6676-6678.jpg"
+   ],
+   "caption": "19 razmer 3.18gr\n\n5.40gr",
+   "msgs": [
+    6676,
+    6677,
+    6678,
+    6679
+   ]
+  },
+  {
+   "id": 6672,
+   "date": "2026-12-16",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 19 o'lcham",
+     "1,88 g"
+    ],
+    [
+     "Zirak",
+     "3,81 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6672-6673.jpg",
+   "imgs": [
+    "images/tg/6672-6673.jpg",
+    "images/tg/6672-6674.jpg",
+    "images/tg/6672-6672.jpg",
+    "images/tg/6672-6675.jpg"
+   ],
+   "caption": "19 razmer 1.88gr\n\n3.81gr",
+   "msgs": [
+    6672,
+    6673,
+    6674,
+    6675
+   ]
+  },
+  {
+   "id": 6668,
+   "date": "2026-12-16",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Zirak",
+     "2,9 g"
+    ],
+    [
+     "Uzuk, 16 o'lcham",
+     "2,14 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6668-6669.jpg",
+   "imgs": [
+    "images/tg/6668-6669.jpg",
+    "images/tg/6668-6671.jpg",
+    "images/tg/6668-6668.jpg",
+    "images/tg/6668-6670.jpg"
+   ],
+   "caption": "2.90gr\n\n16 razmer 2.14gr",
+   "msgs": [
+    6668,
+    6669,
+    6670,
+    6671
+   ]
+  },
+  {
+   "id": 6664,
+   "date": "2026-12-16",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 17 o'lcham",
+     "1,52 g"
+    ],
+    [
+     "Zirak",
+     "2,47 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6664-6665.jpg",
+   "imgs": [
+    "images/tg/6664-6665.jpg",
+    "images/tg/6664-6667.jpg",
+    "images/tg/6664-6664.jpg",
+    "images/tg/6664-6666.jpg"
+   ],
+   "caption": "17 razmer 1.52gr\n\n2.47gr",
+   "msgs": [
+    6664,
+    6665,
+    6666,
+    6667
+   ]
+  },
+  {
+   "id": 6660,
+   "date": "2026-12-16",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Zirak",
+     "2,77 g"
+    ],
+    [
+     "Uzuk, 19 o'lcham",
+     "1,87 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6660-6661.jpg",
+   "imgs": [
+    "images/tg/6660-6661.jpg",
+    "images/tg/6660-6663.jpg",
+    "images/tg/6660-6660.jpg",
+    "images/tg/6660-6662.jpg"
+   ],
+   "caption": "2.77gr \n\n19 razmer 1.87gr",
+   "msgs": [
+    6660,
+    6661,
+    6662,
+    6663
+   ]
+  },
   {
    "id": 6658,
    "date": "2026-12-15",
