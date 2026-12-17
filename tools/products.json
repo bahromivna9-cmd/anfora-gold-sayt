@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-16T20:26:40.023Z",
+ "updated": "2026-12-17T14:39:44.914Z",
  "products": [
+  {
+   "id": 6721,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18 o'lcham",
+     "2,07 g"
+    ],
+    [
+     "Zirak",
+     "4,37 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6721-6723.jpg",
+   "imgs": [
+    "images/tg/6721-6723.jpg",
+    "images/tg/6721-6724.jpg",
+    "images/tg/6721-6721.jpg",
+    "images/tg/6721-6722.jpg"
+   ],
+   "caption": "18 razmer 2.07gr\n\n4.37gr",
+   "msgs": [
+    6721,
+    6722,
+    6723,
+    6724
+   ]
+  },
+  {
+   "id": 6717,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 17 o'lcham",
+     "2,04 g"
+    ],
+    [
+     "Zirak",
+     "3,56 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6717-6719.jpg",
+   "imgs": [
+    "images/tg/6717-6719.jpg",
+    "images/tg/6717-6720.jpg",
+    "images/tg/6717-6717.jpg",
+    "images/tg/6717-6718.jpg"
+   ],
+   "caption": "17 razmer 2.04gr\n\n3.56gr",
+   "msgs": [
+    6717,
+    6718,
+    6719,
+    6720
+   ]
+  },
+  {
+   "id": 6713,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18 o'lcham",
+     "2,15 g"
+    ],
+    [
+     "Zirak",
+     "2,64 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6713-6715.jpg",
+   "imgs": [
+    "images/tg/6713-6715.jpg",
+    "images/tg/6713-6716.jpg",
+    "images/tg/6713-6713.jpg",
+    "images/tg/6713-6714.jpg"
+   ],
+   "caption": "18 razmer 2.15gr\n\n2.64gr",
+   "msgs": [
+    6713,
+    6714,
+    6715,
+    6716
+   ]
+  },
+  {
+   "id": 6709,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18 o'lcham",
+     "2,71 g"
+    ],
+    [
+     "Zirak",
+     "3,57 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6709-6711.jpg",
+   "imgs": [
+    "images/tg/6709-6711.jpg",
+    "images/tg/6709-6712.jpg",
+    "images/tg/6709-6709.jpg",
+    "images/tg/6709-6710.jpg"
+   ],
+   "caption": "18 razmer 2.71gr\n\n3.57gr",
+   "msgs": [
+    6709,
+    6710,
+    6711,
+    6712
+   ]
+  },
+  {
+   "id": 6705,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18 o'lcham",
+     "2,49 g"
+    ],
+    [
+     "Zirak",
+     "4,28 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6705-6707.jpg",
+   "imgs": [
+    "images/tg/6705-6707.jpg",
+    "images/tg/6705-6708.jpg",
+    "images/tg/6705-6705.jpg",
+    "images/tg/6705-6706.jpg"
+   ],
+   "caption": "18 razmer 2.49gr\n\n4.28gr",
+   "msgs": [
+    6705,
+    6706,
+    6707,
+    6708
+   ]
+  },
+  {
+   "id": 6701,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18 o'lcham",
+     "1,75 g"
+    ],
+    [
+     "Zirak",
+     "2,95 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6701-6703.jpg",
+   "imgs": [
+    "images/tg/6701-6703.jpg",
+    "images/tg/6701-6704.jpg",
+    "images/tg/6701-6701.jpg",
+    "images/tg/6701-6702.jpg"
+   ],
+   "caption": "18 razmer 1.75gr\n\n2.95gr",
+   "msgs": [
+    6701,
+    6702,
+    6703,
+    6704
+   ]
+  },
+  {
+   "id": 6697,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 18.5 o'lcham",
+     "2,22 g"
+    ],
+    [
+     "Zirak",
+     "3,95 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6697-6697.jpg",
+   "imgs": [
+    "images/tg/6697-6697.jpg",
+    "images/tg/6697-6698.jpg",
+    "images/tg/6697-6699.jpg",
+    "images/tg/6697-6700.jpg"
+   ],
+   "caption": "18.5 razmer 2.22gr \n\n3.95gr",
+   "msgs": [
+    6697,
+    6698,
+    6699,
+    6700
+   ]
+  },
+  {
+   "id": 6695,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "1-variant",
+     "7,72 g"
+    ],
+    [
+     "2-variant",
+     "7,32 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6695-6696.jpg",
+   "imgs": [
+    "images/tg/6695-6696.jpg",
+    "images/tg/6695-6695.jpg"
+   ],
+   "caption": "7.72gr\n7.32gr",
+   "msgs": [
+    6695,
+    6696
+   ]
+  },
+  {
+   "id": 6693,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "1-variant",
+     "9,04 g"
+    ],
+    [
+     "2-variant",
+     "8,9 g"
+    ],
+    [
+     "3-variant",
+     "7,31 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6693-6693.jpg",
+   "imgs": [
+    "images/tg/6693-6693.jpg",
+    "images/tg/6693-6694.jpg"
+   ],
+   "caption": "9.04gr\n8.90gr\n7.31gr",
+   "msgs": [
+    6693,
+    6694
+   ]
+  },
+  {
+   "id": 6691,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,68 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6691-6692.jpg",
+   "imgs": [
+    "images/tg/6691-6692.jpg",
+    "images/tg/6691-6691.jpg"
+   ],
+   "caption": "1.68gr",
+   "msgs": [
+    6691,
+    6692
+   ]
+  },
+  {
+   "id": 6687,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "9,52 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6687-6688.jpg",
+   "imgs": [
+    "images/tg/6687-6688.jpg",
+    "images/tg/6687-6689.jpg",
+    "images/tg/6687-6687.jpg",
+    "images/tg/6687-6690.jpg"
+   ],
+   "caption": "9.52gr",
+   "msgs": [
+    6687,
+    6688,
+    6689,
+    6690
+   ]
+  },
+  {
+   "id": 6684,
+   "date": "2026-12-17",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "15,61 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6684-6686.jpg",
+   "imgs": [
+    "images/tg/6684-6686.jpg",
+    "images/tg/6684-6684.jpg",
+    "images/tg/6684-6685.jpg"
+   ],
+   "caption": "15.61gr",
+   "msgs": [
+    6684,
+    6685,
+    6686
+   ]
+  },
   {
    "id": 6680,
    "date": "2026-12-16",
