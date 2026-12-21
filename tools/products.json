@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T14:03:12.427Z",
+ "updated": "2026-12-21T08:44:36.255Z",
  "products": [
+  {
+   "id": 6746,
+   "date": "2026-12-21",
+   "status": "aniqlanmoqda",
+   "cat": "zirak",
+   "name": "Zirak to'plami",
+   "vlabel": "Tarkibi",
+   "variants": [
+    [
+     "Uzuk, 17 o'lcham",
+     "2,05 g"
+    ],
+    [
+     "Zirak",
+     "2,9 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6746-6746.jpg",
+   "imgs": [
+    "images/tg/6746-6746.jpg",
+    "images/tg/6746-6747.jpg",
+    "images/tg/6746-6748.jpg",
+    "images/tg/6746-6749.jpg"
+   ],
+   "caption": "17 razmer 2.05gr\n\n2.90gr",
+   "msgs": [
+    6746,
+    6747,
+    6748,
+    6749
+   ]
+  },
   {
    "id": 6742,
    "date": "2026-12-19",
