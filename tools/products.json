@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-21T18:16:00.799Z",
+ "updated": "2026-12-27T12:00:02.033Z",
  "products": [
+  {
+   "id": 6775,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,78 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6775-6776.jpg",
+   "imgs": [
+    "images/tg/6775-6776.jpg",
+    "images/tg/6775-6778.jpg",
+    "images/tg/6775-6775.jpg",
+    "images/tg/6775-6777.jpg"
+   ],
+   "caption": "1.78gr",
+   "msgs": [
+    6775,
+    6776,
+    6777,
+    6778
+   ]
+  },
+  {
+   "id": 6771,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "1-variant",
+     "1,73 g"
+    ],
+    [
+     "2-variant",
+     "1,69 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6771-6771.jpg",
+   "imgs": [
+    "images/tg/6771-6771.jpg",
+    "images/tg/6771-6773.jpg",
+    "images/tg/6771-6772.jpg",
+    "images/tg/6771-6774.jpg"
+   ],
+   "caption": "1.73gr\n1.69gr",
+   "msgs": [
+    6771,
+    6772,
+    6773,
+    6774
+   ]
+  },
   {
    "id": 6766,
    "date": "2026-12-21",
