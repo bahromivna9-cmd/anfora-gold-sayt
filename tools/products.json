@@ -1,6 +1,331 @@
 {
- "updated": "2026-12-27T12:00:02.033Z",
+ "updated": "2026-12-27T17:58:04.923Z",
  "products": [
+  {
+   "id": 6818,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "2,15 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6818-6819.jpg",
+   "imgs": [
+    "images/tg/6818-6819.jpg",
+    "images/tg/6818-6820.jpg",
+    "images/tg/6818-6818.jpg",
+    "images/tg/6818-6821.jpg"
+   ],
+   "caption": "2.15gr",
+   "msgs": [
+    6818,
+    6819,
+    6820,
+    6821
+   ]
+  },
+  {
+   "id": 6814,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "1-variant",
+     "1,86 g"
+    ],
+    [
+     "2-variant",
+     "1,86 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6814-6814.jpg",
+   "imgs": [
+    "images/tg/6814-6814.jpg",
+    "images/tg/6814-6816.jpg",
+    "images/tg/6814-6815.jpg",
+    "images/tg/6814-6817.jpg"
+   ],
+   "caption": "1.86gr\n1.86gr",
+   "msgs": [
+    6814,
+    6815,
+    6816,
+    6817
+   ]
+  },
+  {
+   "id": 6810,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,67 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6810-6811.jpg",
+   "imgs": [
+    "images/tg/6810-6811.jpg",
+    "images/tg/6810-6813.jpg",
+    "images/tg/6810-6810.jpg",
+    "images/tg/6810-6812.jpg"
+   ],
+   "caption": "1.67gr",
+   "msgs": [
+    6810,
+    6811,
+    6812,
+    6813
+   ]
+  },
+  {
+   "id": 6806,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,6 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6806-6807.jpg",
+   "imgs": [
+    "images/tg/6806-6807.jpg",
+    "images/tg/6806-6808.jpg",
+    "images/tg/6806-6806.jpg",
+    "images/tg/6806-6809.jpg"
+   ],
+   "caption": "1.60gr",
+   "msgs": [
+    6806,
+    6807,
+    6808,
+    6809
+   ]
+  },
+  {
+   "id": 6802,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,86 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6802-6803.jpg",
+   "imgs": [
+    "images/tg/6802-6803.jpg",
+    "images/tg/6802-6805.jpg",
+    "images/tg/6802-6802.jpg",
+    "images/tg/6802-6804.jpg"
+   ],
+   "caption": "1.86gr",
+   "msgs": [
+    6802,
+    6803,
+    6804,
+    6805
+   ]
+  },
+  {
+   "id": 6798,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,41 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6798-6799.jpg",
+   "imgs": [
+    "images/tg/6798-6799.jpg",
+    "images/tg/6798-6801.jpg",
+    "images/tg/6798-6798.jpg",
+    "images/tg/6798-6800.jpg"
+   ],
+   "caption": "1.41gr",
+   "msgs": [
+    6798,
+    6799,
+    6800,
+    6801
+   ]
+  },
+  {
+   "id": 6794,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,58 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6794-6795.jpg",
+   "imgs": [
+    "images/tg/6794-6795.jpg",
+    "images/tg/6794-6797.jpg",
+    "images/tg/6794-6794.jpg",
+    "images/tg/6794-6796.jpg"
+   ],
+   "caption": "1.58гр",
+   "msgs": [
+    6794,
+    6795,
+    6796,
+    6797
+   ]
+  },
+  {
+   "id": 6790,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,65 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6790-6791.jpg",
+   "imgs": [
+    "images/tg/6790-6791.jpg",
+    "images/tg/6790-6793.jpg",
+    "images/tg/6790-6790.jpg",
+    "images/tg/6790-6792.jpg"
+   ],
+   "caption": "1.65",
+   "msgs": [
+    6790,
+    6791,
+    6792,
+    6793
+   ]
+  },
+  {
+   "id": 6787,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,76 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6787-6789.jpg",
+   "imgs": [
+    "images/tg/6787-6789.jpg",
+    "images/tg/6787-6787.jpg",
+    "images/tg/6787-6788.jpg"
+   ],
+   "caption": "1.76гр",
+   "msgs": [
+    6787,
+    6788,
+    6789
+   ]
+  },
+  {
+   "id": 6783,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "Og'irligi",
+     "1,41 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6783-6784.jpg",
+   "imgs": [
+    "images/tg/6783-6784.jpg",
+    "images/tg/6783-6786.jpg",
+    "images/tg/6783-6783.jpg",
+    "images/tg/6783-6785.jpg"
+   ],
+   "caption": "1.41гр",
+   "msgs": [
+    6783,
+    6784,
+    6785,
+    6786
+   ]
+  },
+  {
+   "id": 6779,
+   "date": "2026-12-27",
+   "status": "aniqlanmoqda",
+   "cat": "boshqa",
+   "name": "Oltin buyum",
+   "vlabel": "Og'irligi",
+   "variants": [
+    [
+     "1-variant",
+     "1,36 g"
+    ],
+    [
+     "2-variant",
+     "1,37 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6779-6780.jpg",
+   "imgs": [
+    "images/tg/6779-6780.jpg",
+    "images/tg/6779-6782.jpg",
+    "images/tg/6779-6779.jpg",
+    "images/tg/6779-6781.jpg"
+   ],
+   "caption": "1.36гр\n1.37гр",
+   "msgs": [
+    6779,
+    6780,
+    6781,
+    6782
+   ]
+  },
   {
    "id": 6775,
    "date": "2026-12-27",
