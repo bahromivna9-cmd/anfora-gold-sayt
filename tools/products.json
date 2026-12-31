@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T09:15:20.733Z",
+ "updated": "2026-12-31T17:19:56.314Z",
  "products": [
+  {
+   "id": 6867,
+   "date": "2026-12-31",
+   "status": "aniqlanmoqda",
+   "cat": "uzuk",
+   "name": "Tilla uzuk",
+   "vlabel": "O'lcham",
+   "variants": [
+    [
+     "18.5",
+     "1,43 g"
+    ],
+    [
+     "19.5",
+     "1,47 g"
+    ],
+    [
+     "20.5",
+     "1,48 g"
+    ]
+   ],
+   "note": "",
+   "img": "images/tg/6867-6868.jpg",
+   "imgs": [
+    "images/tg/6867-6868.jpg",
+    "images/tg/6867-6867.jpg"
+   ],
+   "caption": "Qizil tilla\n\n18.5 razmer 1.43gr\n19.5 razmer 1.47gr\n20.5  razmer 1.48gr",
+   "msgs": [
+    6867,
+    6868
+   ]
+  },
   {
    "id": 6863,
    "date": "2026-12-31",

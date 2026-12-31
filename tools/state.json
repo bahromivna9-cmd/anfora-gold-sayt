@@ -1,5 +1,5 @@
 {
- "offset": 965402773,
+ "offset": 965402777,
  "groups": {
   "m6822": {
    "id": 6822,
@@ -290,6 +290,45 @@
     6864,
     6865,
     6866
+   ]
+  },
+  "14389671676602690": {
+   "id": 6867,
+   "date": "2026-12-31",
+   "texts": {
+    "6867": "Qizil tilla\n\n18.5 razmer 1.43gr\n19.5 razmer 1.47gr\n20.5  razmer 1.48gr"
+   },
+   "imgs": {
+    "6867": "images/tg/6867-6867.jpg",
+    "6868": "images/tg/6867-6868.jpg"
+   },
+   "msgs": [
+    6867,
+    6868
+   ]
+  },
+  "m6869": {
+   "id": 6869,
+   "date": "2026-12-31",
+   "texts": {
+    "6869": "Hurmatli mijozlar, 2-yanvardan boshlab ish faoliyatimizni davom ettiramiz ✨\n\nYangi yilda ham sizga eng chiroyli tilla taqinchoqlarni taklif qilishga tayyormiz.\n\n💍 Uzuk, sirg'a, zanjir va to'plamlar\n📩 Buyurtma va savollar uchun Direct'ga yozing\n📞 +998 93 589 14 12\n\nQaysi taqinchoqni birinchi ko'rmoqchisiz? Izohda yozing 👇\n\n#anforagold #tilla #oltin #tillataqinchoqlar #zargarlik #2027 #toshkent"
+   },
+   "imgs": {
+    "6869": "images/tg/6869-6869.jpg"
+   },
+   "msgs": [
+    6869
+   ]
+  },
+  "m6870": {
+   "id": 6870,
+   "date": "2026-12-31",
+   "texts": {
+    "6870": "Hurmatli mijozlarimiz! ✨\n\n2026-yil biz uchun ishonch va samimiy munosabatlar yili bo'ldi. Bizni tanlaganingiz, taqinchoqlarimizni quvonch bilan taqqaningiz va har bir buyurtmangiz uchun chin dildan rahmat aytamiz. Sizning ishonchingiz Anfora Gold uchun eng qimmatli boylikdir.\n\nKirib kelayotgan 2027-yil xonadoningizga tinchlik, xotirjamlik va baraka olib kelsin. Har bir kuningiz tilladek yorug', har bir orzuingiz ro'yobga chiqsin. Yaqinlaringiz doimo yoningizda, quvonchli lahzalaringiz esa ko'p bo'lsin.\n\nYangi yilda ham sizni sifatli va chiroyli tilla taqinchoqlar bilan xursand qilishda davom etamiz. 2-yanvardan boshlab buyurtmalaringizni kutamiz.\n\nHurmat bilan,\nAnfora Gold jamoasi 🤍\n\n📩 Direct | 📞 +998 93 589 14 12\n\n#anforagold #yangiyil #2027 #tabrik #tilla #zargarlik"
+   },
+   "imgs": {},
+   "msgs": [
+    6870
    ]
   }
  }
